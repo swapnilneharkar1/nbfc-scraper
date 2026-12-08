@@ -7,7 +7,7 @@
     "expectedCount": null,
     "category": "NBFC",
     "regulator": "RBI",
-    "ms": 4161,
+    "ms": 3709,
     "error": null,
     "notes": "RBI's file has SR No | NBFC Name | Regional Office | Whether CoR for public deposits | Classification | CIN | Address | Email ID. The Classification column is what BRD issue #3 asks for - captured per-entity, not defaulted to a generic 'NBFC' label. CAPTCHA caveat: see manual-downloads/rbi_nbfc.xlsx fallback in scraper.js.",
     "scrapeNote": "manual name override: 1"
@@ -20,7 +20,7 @@
     "expectedCount": null,
     "category": "NBFC",
     "regulator": "RBI",
-    "ms": 1508,
+    "ms": 2297,
     "error": null,
     "notes": "Matches Annex-3 'Cancelled NBFC & ARC'. Same CAPTCHA caveat as rbi_nbfc.",
     "scrapeNote": null
@@ -33,7 +33,7 @@
     "expectedCount": null,
     "category": "PSS Operating",
     "regulator": "RBI",
-    "ms": 3143,
+    "ms": 2400,
     "error": null,
     "notes": null,
     "scrapeNote": null
@@ -59,7 +59,7 @@
     "expectedCount": null,
     "category": "PSS Ceased",
     "regulator": "RBI",
-    "ms": 2,
+    "ms": 3,
     "error": null,
     "notes": null,
     "scrapeNote": null
@@ -72,7 +72,7 @@
     "expectedCount": null,
     "category": "PSS Surrender/Cancelled",
     "regulator": "RBI",
-    "ms": 1,
+    "ms": 3,
     "error": null,
     "notes": "Section D (voluntary surrender). Previously lumped with section E under one 'cancelled' key and the heading regex's character-gap cap was too short to match the real heading text at all, so this section silently returned zero rows - fixed and split into its own category.",
     "scrapeNote": null
@@ -85,7 +85,7 @@
     "expectedCount": null,
     "category": "PSS Surrender/Cancelled",
     "regulator": "RBI",
-    "ms": 1,
+    "ms": 2,
     "error": null,
     "notes": "Section E (cancelled per regulatory requirement) - now separated from section D above.",
     "scrapeNote": null
@@ -98,7 +98,7 @@
     "expectedCount": null,
     "category": "HFCs",
     "regulator": "NHB",
-    "ms": 3502,
+    "ms": 3240,
     "error": "HTTP 403",
     "notes": "Previous version searched the landing page for a link matching /list.*hfc.*\\.pdf$/i and found nothing - the real file is named Registered_Companies.pdf, which doesn't match that pattern at all. Now points directly at the confirmed real URL instead of guessing from a link-text pattern.",
     "scrapeNote": null
@@ -111,7 +111,7 @@
     "expectedCount": null,
     "category": "Private Sector Banks in India",
     "regulator": "RBI",
-    "ms": 7818,
+    "ms": 4774,
     "error": null,
     "notes": null,
     "scrapeNote": null
@@ -124,7 +124,7 @@
     "expectedCount": null,
     "category": "Public Sector Banks in India",
     "regulator": "RBI",
-    "ms": 28,
+    "ms": 66,
     "error": null,
     "notes": null,
     "scrapeNote": null
@@ -150,7 +150,7 @@
     "expectedCount": null,
     "category": "Small Finance Banks (SFB)",
     "regulator": "RBI",
-    "ms": 20,
+    "ms": 31,
     "error": null,
     "notes": null,
     "scrapeNote": null
@@ -163,7 +163,7 @@
     "expectedCount": null,
     "category": "Payments Banks (PB)",
     "regulator": "RBI",
-    "ms": 18,
+    "ms": 38,
     "error": null,
     "notes": null,
     "scrapeNote": null
@@ -176,7 +176,7 @@
     "expectedCount": null,
     "category": "Regional Rural Banks in India",
     "regulator": "RBI",
-    "ms": 22,
+    "ms": 25,
     "error": null,
     "notes": null,
     "scrapeNote": null
@@ -189,7 +189,7 @@
     "expectedCount": null,
     "category": "Foreign banks",
     "regulator": "RBI",
-    "ms": 4,
+    "ms": 5,
     "error": null,
     "notes": null,
     "scrapeNote": "5 foreign-bank name(s) do not end in a usual bank/legal word and may carry address text - review: Bank of America National Association | Bank of Ceylon | Bank of Nova Scotia | Industrial and Commercial Bank of China | Industrial Bank of Korea"
@@ -215,7 +215,7 @@
     "expectedCount": null,
     "category": "State Co-operative Banks",
     "regulator": "RBI",
-    "ms": 1,
+    "ms": 2,
     "error": null,
     "notes": "RBI's Banks page lists ALL State Co-operative Banks in one numbered block (34 entries, scheduled and non-scheduled together). The block is read from the page and split using nonScheduledKeywords. The previous source, a 2014 PDF, was out of date.",
     "scrapeNote": "State Co-op block: 34 banks (24 scheduled, 10 non-scheduled)."
@@ -228,7 +228,7 @@
     "expectedCount": null,
     "category": "Scheduled Urban Co-operative Banks",
     "regulator": "RBI",
-    "ms": 1897,
+    "ms": 825,
     "error": null,
     "notes": "Found via search - direct RBI PDF of Scheduled Urban Co-operative Banks. Same PDF-extraction caveat as rbi_bank_state_coop.",
     "scrapeNote": null
@@ -241,7 +241,7 @@
     "expectedCount": null,
     "category": "Non-Scheduled Urban Co-operative Banks",
     "regulator": "RBI",
-    "ms": 3050,
+    "ms": 2558,
     "error": null,
     "notes": "Found via search - a plausible match for Non-Scheduled Urban Co-op Banks based on its content (urban bank names/addresses), but the filename itself doesn't explicitly confirm Urban vs State scope - verify against the PDF directly.",
     "scrapeNote": null
@@ -254,7 +254,7 @@
     "expectedCount": null,
     "category": "Non-Scheduled State Co-operative Banks",
     "regulator": "RBI",
-    "ms": 2,
+    "ms": 1,
     "error": null,
     "notes": "Same State Co-operative Banks block as rbi_bank_state_coop; this entry takes the non-scheduled banks.",
     "scrapeNote": "State Co-op block: 34 banks (24 scheduled, 10 non-scheduled)."
@@ -267,7 +267,7 @@
     "expectedCount": null,
     "category": "Life Insurance Companies",
     "regulator": "IRDAI",
-    "ms": 17967,
+    "ms": 1874,
     "error": null,
     "notes": null,
     "scrapeNote": null
@@ -280,7 +280,7 @@
     "expectedCount": null,
     "category": "Non-Life Insurance Companies",
     "regulator": "IRDAI",
-    "ms": 11601,
+    "ms": 1894,
     "error": null,
     "notes": "Found via search, matching the same URL naming pattern as the already-working life-insurers1 (just life -> non-life).",
     "scrapeNote": null
@@ -293,7 +293,7 @@
     "expectedCount": null,
     "category": "Health insurer",
     "regulator": "IRDAI",
-    "ms": 8528,
+    "ms": 1955,
     "error": null,
     "notes": "Standalone health insurers (BRD priority 'Health insurer', rank 5). URL taken from IRDAI's own page title 'List of Health Insurers'; layout not yet confirmed against a live run - check this source in Source Reconciliation.",
     "scrapeNote": "seed names added: 5"
@@ -306,7 +306,7 @@
     "expectedCount": null,
     "category": "Re insurers",
     "regulator": "IRDAI",
-    "ms": 6788,
+    "ms": 1798,
     "error": null,
     "notes": "Confirmed real IRDAI page via search - different URL style than the -insurers1 pattern, but genuinely IRDAI's own page for this list.",
     "scrapeNote": null
@@ -319,7 +319,7 @@
     "expectedCount": null,
     "category": "Foreign Reinsurance Branches",
     "regulator": "IRDAI",
-    "ms": 7530,
+    "ms": 2298,
     "error": null,
     "notes": "Added 13 Nov 2026 at the user's request; page layout not yet confirmed against a live run.",
     "scrapeNote": null
@@ -332,7 +332,7 @@
     "expectedCount": null,
     "category": "Brokers",
     "regulator": "IRDAI",
-    "ms": 4783,
+    "ms": 2938,
     "error": null,
     "notes": "Added 13 Nov 2026 at the user's request; page layout not yet confirmed against a live run.",
     "scrapeNote": null
@@ -345,7 +345,7 @@
     "expectedCount": null,
     "category": "Surveyors",
     "regulator": "IRDAI",
-    "ms": 3905,
+    "ms": 2345,
     "error": null,
     "notes": "Added 13 Nov 2026 at the user's request; page layout not yet confirmed against a live run.",
     "scrapeNote": null
@@ -358,7 +358,7 @@
     "expectedCount": null,
     "category": "Web-aggregators",
     "regulator": "IRDAI",
-    "ms": 6402,
+    "ms": 2115,
     "error": null,
     "notes": "Added 13 Nov 2026 at the user's request; page layout not yet confirmed against a live run.",
     "scrapeNote": null
@@ -371,7 +371,7 @@
     "expectedCount": null,
     "category": "Insurance-repository",
     "regulator": "IRDAI",
-    "ms": 2094,
+    "ms": 2169,
     "error": null,
     "notes": "Added 13 Nov 2026 at the user's request; page layout not yet confirmed against a live run.",
     "scrapeNote": null
@@ -384,7 +384,7 @@
     "expectedCount": null,
     "category": "Imf",
     "regulator": "IRDAI",
-    "ms": 2820,
+    "ms": 2987,
     "error": null,
     "notes": "Added 13 Nov 2026 at the user's request; page layout not yet confirmed against a live run.",
     "scrapeNote": null
@@ -397,7 +397,7 @@
     "expectedCount": null,
     "category": "Third-party-administrators",
     "regulator": "IRDAI",
-    "ms": 5058,
+    "ms": 4120,
     "error": null,
     "notes": "Added 13 Nov 2026 at the user's request; page layout not yet confirmed against a live run.",
     "scrapeNote": null
@@ -410,7 +410,7 @@
     "expectedCount": null,
     "category": "CA-Insurer-List",
     "regulator": "IRDAI",
-    "ms": 2333,
+    "ms": 2324,
     "error": null,
     "notes": "CA = Corporate Agents (confirmed). Same -1 suffix pattern as life-insurers1/non-life-insurers1.",
     "scrapeNote": null
@@ -423,10 +423,10 @@
     "expectedCount": 9,
     "category": "Credit Rating Agency",
     "regulator": "SEBI",
-    "ms": 1889,
+    "ms": 2369,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Credit Rating Agency - CRA [ Dec 06, 2026 ]; intmId used: 7; expected: 9; got: 9; via: download; download file rows: 9, distinct names: 9, blank: 0"
+    "scrapeNote": "hub label: Credit Rating Agency - CRA [ Dec 07, 2026 ]; intmId used: 7; expected: 9; got: 9; via: download; download file rows: 9, distinct names: 9, blank: 0"
   },
   {
     "key": "sebi_venture_capital",
@@ -436,10 +436,10 @@
     "expectedCount": 149,
     "category": "Venture Capital Funds",
     "regulator": "SEBI",
-    "ms": 1855,
+    "ms": 1881,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Venture Capital Funds [ Dec 06, 2026 ]; intmId used: 21; expected: 149; got: 146; via: download; download file rows: 149, distinct names: 146, blank: 0"
+    "scrapeNote": "hub label: Registered Venture Capital Funds [ Dec 07, 2026 ]; intmId used: 21; expected: 149; got: 146; via: download; download file rows: 149, distinct names: 146, blank: 0"
   },
   {
     "key": "sebi_foreign_vc",
@@ -449,62 +449,62 @@
     "expectedCount": 313,
     "category": "Registered Foreign Venture Capital Investors",
     "regulator": "SEBI",
-    "ms": 2369,
+    "ms": 1875,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Foreign Venture Capital Investors [ Dec 06, 2026 ]; intmId used: 25; expected: 313; got: 304; via: download; download file rows: 313, distinct names: 304, blank: 0"
+    "scrapeNote": "hub label: Registered Foreign Venture Capital Investors [ Dec 07, 2026 ]; intmId used: 25; expected: 313; got: 304; via: download; download file rows: 313, distinct names: 304, blank: 0"
   },
   {
     "key": "sebi_investment_adviser",
     "url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13",
     "status": "ok",
-    "count": 1105,
-    "expectedCount": 1108,
+    "count": 1106,
+    "expectedCount": 1109,
     "category": "Investment Adviser",
     "regulator": "SEBI",
-    "ms": 4442,
+    "ms": 3997,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Investment Adviser [ Dec 06, 2026 ]; intmId used: 13; expected: 1108; got: 1105; via: download; download file rows: 1108, distinct names: 1105, blank: 0"
+    "scrapeNote": "hub label: Investment Adviser [ Dec 07, 2026 ]; intmId used: 13; expected: 1109; got: 1106; via: download; download file rows: 1109, distinct names: 1106, blank: 0"
   },
   {
     "key": "sebi_broker_equity",
     "url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=30",
     "status": "ok",
     "count": 2663,
-    "expectedCount": 5021,
+    "expectedCount": 5022,
     "category": "Stock Brokers in equity segment",
     "regulator": "SEBI",
-    "ms": 11672,
+    "ms": 10312,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Stock Brokers in equity segment [ Dec 06, 2026 ]; intmId used: 30; expected: 5021; got: 2663; via: download; download file rows: 5021, distinct names: 2663, blank: 0"
+    "scrapeNote": "hub label: Registered Stock Brokers in equity segment [ Dec 07, 2026 ]; intmId used: 30; expected: 5022; got: 2663; via: download; download file rows: 5022, distinct names: 2663, blank: 0"
   },
   {
     "key": "sebi_broker_equity_derivative",
     "url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=31",
     "status": "ok",
-    "count": 1729,
+    "count": 3254,
     "expectedCount": 3809,
     "category": "Stock Brokers in Equity Derivative Segment",
     "regulator": "SEBI",
-    "ms": 9053,
+    "ms": 218665,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Stock Brokers in Equity Derivative Segment [ Dec 06, 2026 ]; intmId used: 31; expected: 3809; got: 1729; via: download; download file rows: 3809, distinct names: 1729, blank: 0"
+    "scrapeNote": "hub label: Registered Stock Brokers in Equity Derivative Segment [ Dec 07, 2026 ]; intmId used: 31; expected: 3809; got: 3254; via: pagination"
   },
   {
     "key": "sebi_broker_commodity_derivative",
     "url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=2",
     "status": "ok",
     "count": 854,
-    "expectedCount": 2125,
+    "expectedCount": 2126,
     "category": "Stock Brokers in Commodity Derivative",
     "regulator": "SEBI",
-    "ms": 5455,
+    "ms": 5037,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Stock Brokers in Commodity Derivative Segment [ Dec 06, 2026 ]; intmId used: 2; expected: 2125; got: 854; via: download; download file rows: 2125, distinct names: 854, blank: 0"
+    "scrapeNote": "hub label: Registered Stock Brokers in Commodity Derivative Segment [ Dec 07, 2026 ]; intmId used: 2; expected: 2126; got: 854; via: download; download file rows: 2126, distinct names: 854, blank: 0"
   },
   {
     "key": "sebi_broker_debt",
@@ -514,10 +514,10 @@
     "expectedCount": 767,
     "category": "Stock Brokers in Debt Segement",
     "regulator": "SEBI",
-    "ms": 2887,
+    "ms": 2911,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Stock Brokers in Debt Segment [ Dec 06, 2026 ]; intmId used: 37; expected: 767; got: 458; via: download; download file rows: 767, distinct names: 458, blank: 0"
+    "scrapeNote": "hub label: Registered Stock Brokers in Debt Segment [ Dec 07, 2026 ]; intmId used: 37; expected: 767; got: 458; via: download; download file rows: 767, distinct names: 458, blank: 0"
   },
   {
     "key": "sebi_broker_interest_rate_derivative",
@@ -527,10 +527,10 @@
     "expectedCount": 1476,
     "category": "Stock Brokers in Interest Rate Derivative",
     "regulator": "SEBI",
-    "ms": 4913,
+    "ms": 3956,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Stock Brokers in Interest Rate Derivative Segment [ Dec 06, 2026 ]; intmId used: 38; expected: 1476; got: 866; via: download; download file rows: 1476, distinct names: 866, blank: 0"
+    "scrapeNote": "hub label: Registered Stock Brokers in Interest Rate Derivative Segment [ Dec 07, 2026 ]; intmId used: 38; expected: 1476; got: 866; via: download; download file rows: 1476, distinct names: 866, blank: 0"
   },
   {
     "key": "sebi_broker_currency_derivative",
@@ -540,36 +540,36 @@
     "expectedCount": 2683,
     "category": "Stock Brokers in Currency Derivative Segment",
     "regulator": "SEBI",
-    "ms": 6503,
+    "ms": 6596,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Stock Brokers in Currency Derivative Segment [ Dec 06, 2026 ]; intmId used: 32; expected: 2683; got: 1455; via: download; download file rows: 2683, distinct names: 1455, blank: 0"
+    "scrapeNote": "hub label: Registered Stock Brokers in Currency Derivative Segment [ Dec 07, 2026 ]; intmId used: 32; expected: 2683; got: 1455; via: download; download file rows: 2683, distinct names: 1455, blank: 0"
   },
   {
     "key": "sebi_portfolio_managers",
     "url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=33",
     "status": "ok",
-    "count": 543,
-    "expectedCount": 546,
+    "count": 544,
+    "expectedCount": 547,
     "category": "Registered Portfolio Managers",
     "regulator": "SEBI",
-    "ms": 2871,
+    "ms": 2901,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Portfolio Managers [ Dec 06, 2026 ]; intmId used: 33; expected: 546; got: 543; via: download; download file rows: 546, distinct names: 543, blank: 0"
+    "scrapeNote": "hub label: Registered Portfolio Managers [ Dec 07, 2026 ]; intmId used: 33; expected: 547; got: 544; via: download; download file rows: 547, distinct names: 544, blank: 0"
   },
   {
     "key": "sebi_mutual_funds",
     "url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=23",
     "status": "ok",
-    "count": 62,
-    "expectedCount": 62,
+    "count": 63,
+    "expectedCount": 63,
     "category": "Mutual Funds",
     "regulator": "SEBI",
-    "ms": 1841,
+    "ms": 1870,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Mutual Funds [ Dec 06, 2026 ]; intmId used: 23; expected: 62; got: 62; via: download; download file rows: 62, distinct names: 62, blank: 0"
+    "scrapeNote": "hub label: Registered Mutual Funds [ Dec 07, 2026 ]; intmId used: 23; expected: 63; got: 63; via: download; download file rows: 63, distinct names: 63, blank: 0"
   },
   {
     "key": "sebi_dp_cdsl",
@@ -579,23 +579,23 @@
     "expectedCount": 757,
     "category": "Depository Participants - CDSL",
     "regulator": "SEBI",
-    "ms": 3383,
+    "ms": 2909,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Depository Participants - CDSL [ Dec 06, 2026 ]; intmId used: 18; expected: 757; got: 649; via: download; download file rows: 757, distinct names: 649, blank: 0"
+    "scrapeNote": "hub label: Registered Depository Participants - CDSL [ Dec 07, 2026 ]; intmId used: 18; expected: 757; got: 649; via: download; download file rows: 757, distinct names: 649, blank: 0"
   },
   {
     "key": "sebi_dp_nsdl",
     "url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=19",
     "status": "ok",
-    "count": 322,
-    "expectedCount": 358,
+    "count": 323,
+    "expectedCount": 359,
     "category": "Depository Participants - NSDL",
     "regulator": "SEBI",
-    "ms": 2381,
+    "ms": 2383,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Depository Participants - NSDL [ Dec 06, 2026 ]; intmId used: 19; expected: 358; got: 322; via: download; download file rows: 358, distinct names: 322, blank: 0"
+    "scrapeNote": "hub label: Registered Depository Participants - NSDL [ Dec 07, 2026 ]; intmId used: 19; expected: 359; got: 323; via: download; download file rows: 359, distinct names: 323, blank: 0"
   },
   {
     "key": "sebi_merchant_bankers",
@@ -605,10 +605,10 @@
     "expectedCount": 253,
     "category": "Merchant Banker",
     "regulator": "SEBI",
-    "ms": 2370,
+    "ms": 1884,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Merchant Bankers [ Dec 06, 2026 ]; intmId used: 9; expected: 253; got: 253; via: download; download file rows: 253, distinct names: 253, blank: 0"
+    "scrapeNote": "hub label: Merchant Bankers [ Dec 07, 2026 ]; intmId used: 9; expected: 253; got: 253; via: download; download file rows: 253, distinct names: 253, blank: 0"
   },
   {
     "key": "sebi_debenture_trustee",
@@ -618,10 +618,10 @@
     "expectedCount": 26,
     "category": "Debentures Trustee",
     "regulator": "SEBI",
-    "ms": 1350,
+    "ms": 1368,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Debentures Trustee [ Dec 06, 2026 ]; intmId used: 6; expected: 26; got: 25; via: download; download file rows: 26, distinct names: 25, blank: 0"
+    "scrapeNote": "hub label: Debentures Trustee [ Dec 07, 2026 ]; intmId used: 6; expected: 26; got: 25; via: download; download file rows: 26, distinct names: 25, blank: 0"
   },
   {
     "key": "sebi_custodians",
@@ -631,10 +631,10 @@
     "expectedCount": 18,
     "category": "Registered Custodians",
     "regulator": "SEBI",
-    "ms": 1340,
+    "ms": 1356,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registered Custodians [ Dec 06, 2026 ]; intmId used: 27; expected: 18; got: 18; via: download; download file rows: 18, distinct names: 18, blank: 0"
+    "scrapeNote": "hub label: Registered Custodians [ Dec 07, 2026 ]; intmId used: 27; expected: 18; got: 18; via: download; download file rows: 18, distinct names: 18, blank: 0"
   },
   {
     "key": "sebi_share_transfer_agent",
@@ -644,10 +644,10 @@
     "expectedCount": 80,
     "category": "Share Transfer Agent",
     "regulator": "SEBI",
-    "ms": 1847,
+    "ms": 1858,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Registrars to an issue and share Transfer Agents [ Dec 06, 2026 ]; intmId used: 10; expected: 80; got: 80; via: download; download file rows: 80, distinct names: 80, blank: 0"
+    "scrapeNote": "hub label: Registrars to an issue and share Transfer Agents [ Dec 07, 2026 ]; intmId used: 10; expected: 80; got: 80; via: download; download file rows: 80, distinct names: 80, blank: 0"
   },
   {
     "key": "sebi_banker_to_issue",
@@ -657,10 +657,10 @@
     "expectedCount": 64,
     "category": "Banker to an Issue",
     "regulator": "SEBI",
-    "ms": 1839,
+    "ms": 1857,
     "error": null,
     "notes": null,
-    "scrapeNote": "hub label: Banker to an Issue [ Dec 06, 2026 ]; intmId used: 5; expected: 64; got: 64; via: download; download file rows: 64, distinct names: 64, blank: 0"
+    "scrapeNote": "hub label: Banker to an Issue [ Dec 07, 2026 ]; intmId used: 5; expected: 64; got: 64; via: download; download file rows: 64, distinct names: 64, blank: 0"
   },
   {
     "key": "pfrda_pension_fund",
@@ -670,7 +670,7 @@
     "expectedCount": null,
     "category": "Pension Fund",
     "regulator": "PFRDA",
-    "ms": 3971,
+    "ms": 5497,
     "error": null,
     "notes": "Previous version read EVERY table on the page and so picked up the wrong one. The page's raw text/HTML is saved to output/diagnostics/ on every run so the selection can be checked.",
     "scrapeNote": null
@@ -683,7 +683,7 @@
     "expectedCount": null,
     "category": "Mutual Funds",
     "regulator": "AMFI",
-    "ms": 375805,
+    "ms": 348747,
     "error": null,
     "notes": "Added 19 Nov 2026. Same categories as the SEBI Mutual Funds list; an AMC present in both is one entity.",
     "scrapeNote": "59 AMC name(s) from 60 member page(s); 1 page(s) gave no AMC name: Association of Mutual Funds in India (Waiting failed: 20000ms exceeded)"
